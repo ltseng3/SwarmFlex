@@ -1,0 +1,63 @@
+{
+  "site_id": "dc-a",
+  "epoch_utc": "2026-11-21T00:00:00Z",
+  "topology_json": "vendor/opendt-upstream/workload/SURF/topology.json",
+  "runner_executable": "vendor/opendt-upstream/opendc/bin/OpenDCExperimentRunner/bin/OpenDCExperimentRunner",
+  "scheduler": "Mem",
+  "at_s": 600,
+  "max_output_age_s": 300,
+  "workloads": [
+    {
+      "job": {
+        "job_id": "a-essential-1",
+        "start_s": 0,
+        "duration_s": 7200,
+        "power_kw": 0,
+        "latest_start_s": 0,
+        "movable": false
+      },
+      "compute": {
+        "cpu_count": 8,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 8192,
+        "cpu_usage_mhz": 1500
+      }
+    },
+    {
+      "job": {
+        "job_id": "a-batch-1",
+        "start_s": 600,
+        "duration_s": 3000,
+        "power_kw": 100,
+        "latest_start_s": 2100,
+        "movable": true
+      },
+      "compute": {
+        "cpu_count": 12,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 12288,
+        "cpu_usage_mhz": 1950
+      }
+    },
+    {
+      "job": {
+        "job_id": "a-batch-2",
+        "start_s": 600,
+        "duration_s": 2400,
+        "power_kw": 100,
+        "latest_start_s": 2400,
+        "movable": true
+      },
+      "compute": {
+        "cpu_count": 16,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 16384,
+        "cpu_usage_mhz": 1750
+      }
+    }
+  ],
+  "proposed_new_starts": {
+    "a-batch-1": 1200,
+    "a-batch-2": 1500
+  }
+}

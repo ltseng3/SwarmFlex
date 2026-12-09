@@ -1,0 +1,117 @@
+{
+  "accepted": true,
+  "activation": {
+    "activated_sites": [
+      "dc-a"
+    ],
+    "delivered_kw": 800,
+    "failed_sites": [
+      "dc-b"
+    ],
+    "request_id": "grid-event-001"
+  },
+  "actual_reduction_kw": 800,
+  "attempts": 1,
+  "backend": "deterministic_toy_dc; OpenDT not running in this demonstration",
+  "baseline_site_power_kw": {
+    "dc-a": 1800,
+    "dc-b": 1800
+  },
+  "commitments": [
+    {
+      "reservation_id": "grid-event-001:attempt-1:dc-a",
+      "reserved_kw": 800,
+      "site_id": "dc-a"
+    },
+    {
+      "reservation_id": "grid-event-001:attempt-1:dc-b",
+      "reserved_kw": 500,
+      "site_id": "dc-b"
+    }
+  ],
+  "message_counts": {
+    "flex.activate": 2,
+    "flex.arm": 2,
+    "flex.query": 2,
+    "flex.reserve": 2
+  },
+  "per_site_events": {
+    "dc-a": [
+      "site_created",
+      "reserved",
+      "armed",
+      "activated"
+    ],
+    "dc-b": [
+      "site_created",
+      "reserved",
+      "armed"
+    ]
+  },
+  "reason": "armed",
+  "request_kw": 1150,
+  "reserved_kw": 1300,
+  "scenario": "activation_loss",
+  "site_power_after_kw": {
+    "dc-a": 1000,
+    "dc-b": 1800
+  },
+  "transport_trace": [
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:1",
+      "from": "grid",
+      "kind": "flex.query",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:2",
+      "from": "grid",
+      "kind": "flex.query",
+      "to": "dc-b"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:3",
+      "from": "grid",
+      "kind": "flex.reserve",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:4",
+      "from": "grid",
+      "kind": "flex.reserve",
+      "to": "dc-b"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:5",
+      "from": "grid",
+      "kind": "flex.arm",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:6",
+      "from": "grid",
+      "kind": "flex.arm",
+      "to": "dc-b"
+    },
+    {
+      "at_s": 600,
+      "correlation_id": "grid-event-001:7",
+      "from": "grid",
+      "kind": "flex.activate",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 600,
+      "correlation_id": "grid-event-001:8",
+      "from": "grid",
+      "kind": "flex.activate",
+      "to": "dc-b"
+    }
+  ]
+}

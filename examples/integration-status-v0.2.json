@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "upstream_opendt_commit": "21da08cc20fdbc391780b0800bf83fdfb2695e90",
+  "total_pytest_passed": 25,
+  "successful_checks": [
+    "unit and contract tests",
+    "native OpenDT-shaped runner integration tests with an injected runner",
+    "two-site federation through native scenario adapter using an injected runner",
+    "local OpenDT HTTP contract stub",
+    "four toy baseline scenarios",
+    "bootstrap shell syntax",
+    "Python compileall",
+    "CLI script help"
+  ],
+  "not_executed": [
+    "full upstream OpenDT Docker stack",
+    "OpenDC bundled Java executable",
+    "real Parquet Arrow IO in native scenario",
+    "live OpenDT REST smoke test",
+    "RTDS hardware"
+  ],
+  "reason": "No Docker engine or terminal outbound DNS; pyarrow and upstream OpenDC binary are not installed in this execution environment.",
+  "environment_python": "3.13.5",
+  "actual_calibrated_power_claim": false
+}

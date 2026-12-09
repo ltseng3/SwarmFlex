@@ -1,0 +1,79 @@
+{
+  "accepted": false,
+  "activation": null,
+  "actual_reduction_kw": 0,
+  "attempts": 2,
+  "backend": "deterministic_toy_dc; OpenDT not running in this demonstration",
+  "baseline_site_power_kw": {
+    "dc-a": 1800,
+    "dc-b": 1800
+  },
+  "commitments": [],
+  "message_counts": {
+    "flex.query": 3,
+    "flex.release": 1,
+    "flex.reserve": 2
+  },
+  "per_site_events": {
+    "dc-a": [
+      "site_created",
+      "reserved",
+      "released"
+    ],
+    "dc-b": [
+      "site_created"
+    ]
+  },
+  "reason": "insufficient_feasible_offers",
+  "request_kw": 1150,
+  "reserved_kw": 0,
+  "scenario": "partition",
+  "site_power_after_kw": {
+    "dc-a": 1800,
+    "dc-b": 1800
+  },
+  "transport_trace": [
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:1",
+      "from": "grid",
+      "kind": "flex.query",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:2",
+      "from": "grid",
+      "kind": "flex.query",
+      "to": "dc-b"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:3",
+      "from": "grid",
+      "kind": "flex.reserve",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:4",
+      "from": "grid",
+      "kind": "flex.reserve",
+      "to": "dc-b"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:5",
+      "from": "grid",
+      "kind": "flex.release",
+      "to": "dc-a"
+    },
+    {
+      "at_s": 0,
+      "correlation_id": "grid-event-001:6",
+      "from": "grid",
+      "kind": "flex.query",
+      "to": "dc-a"
+    }
+  ]
+}

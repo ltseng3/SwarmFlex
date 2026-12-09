@@ -1,0 +1,14 @@
+{
+  "kind": "opendc_preflight",
+  "ready": false,
+  "checks": {
+    "java": true,
+    "pyarrow": false,
+    "upstream_odt_common": false,
+    "dc-a.runner_executable": false,
+    "dc-a.topology_json": false,
+    "dc-b.runner_executable": false,
+    "dc-b.topology_json": false
+  },
+  "upstream_pin": "21da08cc20fdbc391780b0800bf83fdfb2695e90"
+}

@@ -1,0 +1,11 @@
+{
+  "site": "dc-c",
+  "input_sha256": "09aa8456421fea3726e2c2c170982dd94ef7eda26ef73291969da601f7224e5c",
+  "power_sha256": "f132a737f674aa5997cd1173634d5bdcaa6ae2bd6d953c59045cd7af3bd72029",
+  "power_csv_sha256": "f89eda44fcf098bc360b16d649ceab583243d29e19d8b5434656d3ec08e8538c",
+  "elapsed_seconds": 3.148,
+  "sample_count": 60,
+  "task_count": 115,
+  "runner": "OpenDT bundled OpenDCExperimentRunner",
+  "run_kind": "actual_java_opendc"
+}

@@ -1,0 +1,24 @@
+{
+  "site_id": "dc-a",
+  "epoch_utc": "2026-11-21T00:00:00Z",
+  "topology_json": "vendor/opendt-upstream/workload/SURF/topology.json",
+  "runner_executable": "vendor/opendt-upstream/opendc/bin/OpenDCExperimentRunner/bin/OpenDCExperimentRunner",
+  "run_root": "runs/opendt-scenarios",
+  "scheduler": "Mem",
+  "at_s": 600,
+  "workloads": [
+    {
+      "job": {"job_id": "private-critical", "start_s": 0, "duration_s": 3600,
+              "power_kw": 0, "latest_start_s": 0, "movable": false},
+      "compute": {"cpu_count": 2, "cpu_capacity_mhz": 2100, "mem_capacity_mb": 2048,
+                  "cpu_usage_mhz": 1400}
+    },
+    {
+      "job": {"job_id": "private-flexible", "start_s": 600, "duration_s": 600,
+              "power_kw": 100, "latest_start_s": 1500, "movable": true},
+      "compute": {"cpu_count": 4, "cpu_capacity_mhz": 2100, "mem_capacity_mb": 4096,
+                  "cpu_usage_mhz": 1800}
+    }
+  ],
+  "proposed_new_starts": {"private-flexible": 900}
+}

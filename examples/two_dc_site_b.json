@@ -1,0 +1,62 @@
+{
+  "site_id": "dc-b",
+  "epoch_utc": "2026-11-21T00:00:00Z",
+  "topology_json": "vendor/opendt-upstream/workload/SURF/topology.json",
+  "runner_executable": "vendor/opendt-upstream/opendc/bin/OpenDCExperimentRunner/bin/OpenDCExperimentRunner",
+  "scheduler": "Mem",
+  "at_s": 600,
+  "max_output_age_s": 300,
+  "workloads": [
+    {
+      "job": {
+        "job_id": "b-interactive-1",
+        "start_s": 0,
+        "duration_s": 3600,
+        "power_kw": 0,
+        "latest_start_s": 0,
+        "movable": false
+      },
+      "compute": {
+        "cpu_count": 4,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 8192,
+        "cpu_usage_mhz": 1100
+      }
+    },
+    {
+      "job": {
+        "job_id": "b-analytics-1",
+        "start_s": 300,
+        "duration_s": 2700,
+        "power_kw": 0,
+        "latest_start_s": 300,
+        "movable": false
+      },
+      "compute": {
+        "cpu_count": 6,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 6144,
+        "cpu_usage_mhz": 1300
+      }
+    },
+    {
+      "job": {
+        "job_id": "b-flex-research",
+        "start_s": 600,
+        "duration_s": 2400,
+        "power_kw": 100,
+        "latest_start_s": 2100,
+        "movable": true
+      },
+      "compute": {
+        "cpu_count": 10,
+        "cpu_capacity_mhz": 2100,
+        "mem_capacity_mb": 10240,
+        "cpu_usage_mhz": 1850
+      }
+    }
+  ],
+  "proposed_new_starts": {
+    "b-flex-research": 1500
+  }
+}

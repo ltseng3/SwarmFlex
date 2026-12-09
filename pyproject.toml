@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swarmflex-research"
+version = "0.6.0"
+description = "Federated, simulator-neutral energy flexibility coordination research prototype"
+requires-python = ">=3.11"
+dependencies = []
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=1.11"]
+opendt = ["pandas>=2", "pyarrow>=13", "pydantic>=2.12"]
+opendc3 = ["pandas>=2", "pyarrow>=13"]
+plots = ["matplotlib>=3.7", "numpy>=1.26"]
+
+[project.scripts]
+swarmflex-demo = "swarmflex.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "experiments"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

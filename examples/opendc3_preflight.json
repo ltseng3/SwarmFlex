@@ -1,0 +1,9 @@
+{
+  "status": "NOT_READY",
+  "checks": {
+    "compiled_opendc3_cli": false,
+    "pyarrow_available": false,
+    "pandas_available": true,
+    "source_archive_sha256": "33cea424ce03be94075bffd73a892c8cbf4ce1a34776ffd9d5a597f128e62b73"
+  }
+}

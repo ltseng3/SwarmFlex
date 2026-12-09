@@ -1,0 +1,29 @@
+{
+  "clusters": [
+    {
+      "name": "dc-b-cluster",
+      "hosts": [
+        {
+          "name": "dc-b-compute",
+          "count": 18,
+          "cpu": {
+            "coreCount": 24,
+            "coreSpeed": "2.1 GHz"
+          },
+          "memory": {
+            "size": "256 GiB"
+          },
+          "cpuPowerModel": {
+            "type": "linear",
+            "idlePower": "140 Watts",
+            "maxPower": "650 Watts"
+          }
+        }
+      ],
+      "powerSource": {
+        "name": "grid-b",
+        "maxPower": "500000 Watts"
+      }
+    }
+  ]
+}

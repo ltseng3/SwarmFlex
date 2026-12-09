@@ -1,0 +1,29 @@
+{
+  "clusters": [
+    {
+      "name": "dc-a-cluster",
+      "hosts": [
+        {
+          "name": "dc-a-compute",
+          "count": 24,
+          "cpu": {
+            "coreCount": 32,
+            "coreSpeed": "2.1 GHz"
+          },
+          "memory": {
+            "size": "256 GiB"
+          },
+          "cpuPowerModel": {
+            "type": "linear",
+            "idlePower": "180 Watts",
+            "maxPower": "850 Watts"
+          }
+        }
+      ],
+      "powerSource": {
+        "name": "grid-a",
+        "maxPower": "500000 Watts"
+      }
+    }
+  ]
+}

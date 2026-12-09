@@ -1,0 +1,15 @@
+{
+  "source_sha256": "33cea424ce03be94075bffd73a892c8cbf4ce1a34776ffd9d5a597f128e62b73",
+  "java": "openjdk 21.0.12.1",
+  "gradle_distribution": "8.14.4",
+  "gradle_build_status": "FAILED_DNS_UNKNOWN_HOST",
+  "native_opendc_executed": false,
+  "opendc_power_traces_produced": false,
+  "contract_tests_passed": 37,
+  "sdk_scenarios_prepared": 4,
+  "runtime_issues": [
+    "Gradle 8.14.4 not cached",
+    "services.gradle.org could not be resolved",
+    "pyarrow unavailable"
+  ]
+}
