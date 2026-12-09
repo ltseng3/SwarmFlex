@@ -232,3 +232,29 @@ the correctness decisions.
 The four toy scenario outputs and the minimal-site example above were
 checked against the v0.6 source bundle. The native and Redis steps are
 documented workflows, not newly executed CloudLab experiments.
+
+## 7. Power-audience progress figures
+
+From the repository root, with the virtual environment activated:
+
+```sh
+python -m pip install -e '.[plots]'
+python experiments/coordination_mechanisms.py --out runs/coordination-001 --trials 1000
+python experiments/coordination_water_toy.py --out runs/coordination-001
+python experiments/swarmflex_progress_plots.py --run runs/coordination-001
+```
+
+The plotting script writes four PNG (300 DPI) and vector PDF figure pairs
+plus `cross_domain_faults.csv` under
+`runs/coordination-001/power_audience_plots/`. The figures cover adaptive
+allocation under faults, local operating restrictions, water storage, and
+cross-domain contingency response. These are policy-level experiments using
+archived OpenDC-derived offers and an analytical pump, not new native OpenDC
+runs or hydraulic-network simulations. Outages are known before allocation.
+
+To download the figures, run this from your laptop's local terminal,
+replacing CLOUDLAB_HOST with the hostname used for SSH:
+
+```sh
+scp -r USER@CLOUDLAB_HOST:~/SwarmFlex/runs/coordination-001/power_audience_plots .
+```
