@@ -18,8 +18,14 @@ swarmflex-demo --scenario normal
 swarmflex-demo --scenario activation_loss
 ```
 
-See [CloudLab setup](docs/CLOUDLAB.md), [Milestone 1 changes](docs/MILESTONE1.md),
-[archived evidence policy](docs/ARCHIVE.md) and [transport benchmarks](benchmark/README.md).
+## Documentation
+
+- [Hands-on tutorial](docs/TUTORIAL.md) — start here; four scenarios, a minimal Python example, native OpenDC and benchmark workflows.
+- [Architecture design](docs/ARCHITECTURE.md) — components, protocol sequence, state machine, data contracts, model boundaries and deployment diagrams.
+- [CloudLab setup](docs/CLOUDLAB.md) — installation and experiment runbook.
+- [Milestone 1 changes](docs/MILESTONE1.md) — engineering decisions and fixes.
+- [Archived evidence policy](docs/ARCHIVE.md) — provenance and historical results.
+- [Transport benchmarks](benchmark/README.md) — communication experiments.
 
 ## Actual OpenDC simulation (external Java 21 runner)
 
